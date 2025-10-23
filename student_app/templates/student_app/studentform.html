@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>studentform</title>
+    </head>
+    <body>
+        <h1>Student Form</h1>
+        <form  method="post" >
+            {% csrf_token %}
+            <label>name</label>
+            <input type="text" name="name"  required />
+            <label>std_class</label>
+            <input type="text" name="std_class" required />
+            <label>age</label>
+            <input type="text" name="age" required/>
+            <label>yearofJoining</label>
+            <input type="text" name="yearofJoining" required/>
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>
